@@ -1,0 +1,263 @@
+/* ─── Каркас страницы ────────────────────────────────────────
+ * Все страницы, кроме ленты (у неё таблица на всю высоту), — `.page` с `.page-head`:
+ * заголовок слева, управление справа, контент одной ширины. Раньше у каждой страницы
+ * была своя ширина и свой заголовок.
+ */
+.page {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.page-inner {
+  width: 100%;
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--sp-6) var(--page-pad) var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+.page-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  min-height: 36px;
+}
+
+.page-title {
+  font-size: var(--fs-xl);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.page-sub {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.page-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+/* ─── Карточки ───────────────────────────────────────────── */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.card-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+
+.card-title {
+  font-size: var(--fs-base);
+  font-weight: 600;
+}
+
+.card-hint {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+/* Подпись к значению: «Доходы», «Ставка», шапки колонок вне DataTable. */
+.label {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* ─── Числа ──────────────────────────────────────────────── */
+.num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.amount-credit {
+  color: var(--credit);
+  font-variant-numeric: tabular-nums;
+  display: block;
+  text-align: right;
+}
+
+.amount-debit {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  display: block;
+  text-align: right;
+}
+
+.amount-zero {
+  color: var(--text-muted);
+}
+
+/* ─── Typography utilities ───────────────────────────────── */
+.monospace {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.text-ellipsis {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ─── Table layout ───────────────────────────────────────── */
+.table-wrapper {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-footer {
+  padding: 6px 16px;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+/* ─── Icon buttons (± add/remove rows) ──────────────────── */
+.row-btns {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 100ms, color 100ms, border-color 100ms;
+  padding: 0;
+}
+
+.icon-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.minus-btn:not(:disabled):hover {
+  background: var(--palette-red100);
+  border-color: var(--palette-red300);
+  color: var(--palette-red500);
+}
+
+.plus-btn:hover {
+  background: var(--accent-light);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--accent);
+}
+
+/* ─── Вкладки страницы ───────────────────────────────────────
+ * Переключают то, что показано на странице («Все / Без категории», «Категории / Календарь /
+ * Плитка»). Параметры внутри вида — сегментами (SelectButton), не вкладками.
+ */
+.view-tabs {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--sp-5);
+  padding: var(--sp-3) var(--sp-5) 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.view-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0 10px;
+  font: inherit;
+  font-size: var(--fs-base);
+  font-weight: 500;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+.view-tab:hover { color: var(--text); }
+.view-tab.active { color: var(--text); border-bottom-color: var(--accent); }
+
+.tab-count {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 18px;
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: 9px;
+  text-align: center;
+  color: #fff;
+  background: var(--accent);
+}
+
+/* Правый край строки вкладок — счётчик или управление. */
+.view-tabs-end {
+  margin-left: auto;
+  padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+/* ─── Теги операции ──────────────────────────────────────────
+   Заметка и «входит в план» (ДР, ЖКХ) — равноправные плашки: в ленте, во всех таблицах, в карточке
+   операции и в выпадающих списках выглядят одинаково. */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  max-width: 280px;
+  padding: 1px 9px 1px 7px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 18px;
+  white-space: nowrap;
+}
+.tag .pi { flex-shrink: 0; font-size: 10px; }
+.tag-text { overflow: hidden; text-overflow: ellipsis; }
+.tag--note {
+  background: color-mix(in srgb, var(--palette-amber500) 20%, var(--bg-surface));
+  border-color: color-mix(in srgb, var(--palette-amber500) 45%, transparent);
+  color: var(--palette-coffee900);
+}
+.tag--plan {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg-surface));
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--palette-rust600);
+  flex-shrink: 0;
+}
+.tag--editable { cursor: pointer; }
+.tag--editable:hover { border-color: var(--accent); }

@@ -1,0 +1,76 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Kotlin ###
+.kotlin
+
+### Frontend ###
+frontend/node_modules/
+frontend/dist/
+extension/node_modules/
+extension/dist/
+
+## Sensitive data
+.env
+/src/test/resources/statements/
+
+## Playwright
+/playwright/
+
+##
+graphify-out/**
+# Local exports, credentials and development tools
+.env.*
+*.pdf
+*.csv
+*.tsv
+*.ofx
+*.qfx
+*.xlsx
+*.xls
+*.dump
+*.backup
+*.p12
+*.pfx
+*.pem
+*.key
+*.har
+/exports/
+/backups/
+/.claude/
+/.codex/

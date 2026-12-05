@@ -1,0 +1,314 @@
+{
+  "format": "bank-o-matic/raiffeisen-feed",
+  "version": 1,
+  "exportedAt": "2054-10-11T14:00:00Z",
+  "period": { "from": "2049-01-01", "to": "2054-10-11" },
+  "productList": [
+    {
+      "id": 1001,
+      "cba": "40817810000000001111",
+      "openDate": "2045-11-30",
+      "accountType": { "value": "CURRENT", "name": "Текущий" },
+      "statusId": "OPEN",
+      "currency": { "id": "RUR", "shortName": "RUB" },
+      "linkedCards": [
+        { "pan": "520000******1111", "cardholder": "DEMO TEST", "expire": "2057-02-28", "paymentSystem": "MasterCard" }
+      ],
+      "balance": { "available": 150000.50, "totalHeld": 0.00 }
+    },
+    {
+      "id": 1002,
+      "cba": "40817978000000002222",
+      "openDate": "2046-12-25",
+      "accountType": { "value": "CURRENT", "name": "Текущий" },
+      "statusId": "OPEN",
+      "currency": { "id": "EUR", "shortName": "EUR" },
+      "linkedCards": [],
+      "balance": { "available": 3000.00, "totalHeld": 0.00 }
+    },
+    {
+      "id": 1004,
+      "cba": "40817810000000004444",
+      "openDate": "2048-03-18",
+      "accountType": { "value": "CURRENT", "name": "Текущий" },
+      "statusId": "OPEN",
+      "preferences": { "name": "Резерв" },
+      "currency": { "id": "RUR", "shortName": "RUB" },
+      "linkedCards": [],
+      "balance": { "available": 0.13, "totalHeld": 0.00 }
+    }
+  ],
+  "operations": [
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000001" },
+      "status": "COMPLETE",
+      "title": "Кафе Ромашка",
+      "date": "2054-03-09T16:52 +03:00",
+      "time": "16:52:45",
+      "operationType": "CARD",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": -750.5, "currencyId": "RUR" } },
+      "operationAmount": { "amount": { "value": -750.5, "currencyId": "RUR" } },
+      "category": { "id": "9", "name": "Фастфуд" },
+      "merchant": { "description": "Кафе Ромашка", "mcc": "5814", "rawName": "ROMASHKA CAFE" },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "DEBIT", "accountName": "Текущий счет", "accountId": 1001 } ],
+      "cards": [ { "shortNum": "520000******1111", "role": "DEBIT", "cardId": 5551 } ],
+      "identifiers": { "trxNewInterimId": "ZP00000000000001" }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000002" },
+      "status": "COMPLETE",
+      "title": "Иван Иванович И",
+      "date": "2054-08-21T16:47 +03:00",
+      "time": "16:47:15",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_OUTGOING",
+      "accountAmount": { "amount": { "value": -100000.0, "currencyId": "RUB" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountName": "Текущий счет", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Иван Иванович И", "phoneNumber": "79000000001", "bankInfo": { "name": "Т-Банк", "bankId": "100000000004" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000003" },
+      "status": "COMPLETE",
+      "title": "Иван Иванович И",
+      "date": "2054-08-22T10:00 +03:00",
+      "time": "10:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_OUTGOING",
+      "accountAmount": { "amount": { "value": -5000.0, "currencyId": "RUB" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Иван Иванович И", "phoneNumber": "79000000001", "bankInfo": { "name": "Тинькофф Банк" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000004" },
+      "status": "COMPLETE",
+      "title": "Иван Иванович И",
+      "date": "2054-08-23T10:00 +03:00",
+      "time": "10:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_INCOMING",
+      "accountAmount": { "amount": { "value": 40000.0, "currencyId": "RUB" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "CREDIT", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Иван Иванович И", "phoneNumber": "79000000001", "bankInfo": { "name": "Т-Банк" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000005" },
+      "status": "COMPLETE",
+      "title": "Иван Иванович И",
+      "date": "2054-08-24T10:00 +03:00",
+      "time": "10:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_OUTGOING",
+      "accountAmount": { "amount": { "value": -1000.0, "currencyId": "RUB" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Иван Иванович И", "phoneNumber": "79000000001", "bankInfo": { "name": "Т-Банк" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000006" },
+      "status": "COMPLETE",
+      "title": "Иван Иванович И",
+      "date": "2054-08-25T10:00 +03:00",
+      "time": "10:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_OUTGOING",
+      "accountAmount": { "amount": { "value": -2000.0, "currencyId": "RUB" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Иван Иванович И", "phoneNumber": "79000000001", "bankInfo": { "name": "Т-Банк" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "a0000000-0000-0000-0000-000000000007" },
+      "status": "COMPLETE",
+      "title": "Пётр Сергеевич К",
+      "date": "2054-08-26T12:30 +03:00",
+      "time": "12:30:10",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SBP_TRANSFER_OUTGOING",
+      "accountAmount": { "amount": { "value": -3000.0, "currencyId": "RUB" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ],
+      "transferByPhone": { "pam": "Пётр Сергеевич К", "phoneNumber": "79000000002", "bankInfo": { "name": "Сбербанк" } }
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "b0000000-0000-0000-0000-000000000008" },
+      "status": "COMPLETE",
+      "title": "Рублевый перевод между счетами Клиента",
+      "date": "2052-11-01T23:41 +03:00",
+      "time": "23:41:58",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "TRANSFER_TO_YOURSELF",
+      "accountAmount": { "amount": { "value": 90000, "currencyId": "RUR" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "accounts": [
+        { "shortCba": "*0003333", "role": "DEBIT", "accountName": "Тестовая цель", "accountId": 1003 },
+        { "shortCba": "*0001111", "role": "CREDIT", "accountName": "Текущий счет", "accountId": 1001 }
+      ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000009" },
+      "status": "COMPLETE",
+      "title": "Получили доход за август по накопительному счету",
+      "date": "2051-08-31T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "SAVING_ACC_INCOME",
+      "accountAmount": { "amount": { "value": 1.21, "currencyId": "RUR" } },
+      "category": { "id": "35", "name": "Проценты по депозитам" },
+      "accounts": [ { "shortCba": "40817810******3333", "role": "CREDIT", "accountName": "Тестовая цель", "accountId": 1003 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000010" },
+      "status": "COMPLETE",
+      "title": "FX RUR/EUR [.0148] WEB",
+      "date": "2050-11-10T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "FX_TRANSFER",
+      "accountAmount": { "amount": { "value": -400000, "currencyId": "RUR" } },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "DEBIT", "accountId": 1001 } ],
+      "identifiers": { "trxNewInterimId": "ZP00000000000010" }
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000011" },
+      "status": "COMPLETE",
+      "title": "FX RUR/EUR [.0148] WEB",
+      "date": "2050-11-10T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "FX_TRANSFER",
+      "accountAmount": { "amount": { "value": 5923.29, "currencyId": "EUR" } },
+      "accounts": [ { "shortCba": "40817978******2222", "role": "CREDIT", "accountId": 1002 } ],
+      "identifiers": { "trxNewInterimId": "ZP00000000000010" }
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000012" },
+      "status": "COMPLETE",
+      "title": "Комиссия за перевод валюты",
+      "date": "2050-11-10T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": -17.7, "currencyId": "EUR" } },
+      "accounts": [ { "shortCba": "40817978******2222", "role": "DEBIT", "accountId": 1002 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000013" },
+      "status": "COMPLETE",
+      "title": "Тинькофф",
+      "date": "2053-06-01T09:00 +03:00",
+      "time": "09:00:01",
+      "operationType": "CARD",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": -25000, "currencyId": "RUR" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "merchant": { "description": "Тинькофф", "mcc": "6538" },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "DEBIT", "accountId": 1001 } ],
+      "cards": [ { "shortNum": "520000******1111", "role": "DEBIT", "cardId": 5551 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000014" },
+      "status": "COMPLETE",
+      "title": "рублевый перевод,Для зачисления на счет Иванова Ивана Ивановича Заработная плата за Мар,номер счета отправителя-40702810000000000001",
+      "date": "2054-04-10T10:08 +03:00",
+      "time": "10:08:38",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": 263486.14, "currencyId": "RUR" } },
+      "category": { "id": "-1", "name": "Другие операции" },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "CREDIT", "accountId": 1001 } ],
+      "identifiers": { "trxNewInterimId": "RC40Q4APP0000N7A" }
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000015" },
+      "status": "COMPLETE",
+      "title": "Уведомления по дебетовой карте",
+      "date": "2054-05-01T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": -59, "currencyId": "RUR" } },
+      "category": { "id": "-1", "name": "Другие операции" },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "DEBIT", "accountId": 1001 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "c0000000-0000-0000-0000-000000000016" },
+      "status": "COMPLETE",
+      "title": "Оплатили кредит по графику",
+      "date": "2051-01-11T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "PLAN_PAYMENT",
+      "accountAmount": { "amount": { "value": -1200.340000000001, "currencyId": "RUR" } },
+      "category": { "id": "77", "name": "Кредиты и ипотека" },
+      "loan": { "id": "ABC123", "title": "Ипотека, ABC123", "type": "MORT" },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000017" },
+      "status": "PROCESSING",
+      "title": "Частично оплатили кредит",
+      "date": "2049-10-19T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "PART_EARLY_PAYMENT",
+      "accountAmount": { "amount": { "value": -300000, "currencyId": "RUR" } },
+      "accounts": [ { "shortCba": "*0001111", "role": "DEBIT", "accountId": 1001 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_CLIENT_TRX_ID", "value": "9000000018" },
+      "status": "COMPLETE",
+      "title": "Зачисление Д/С на брокерский счет",
+      "date": "2050-12-21T00:00 +03:00",
+      "time": "00:00:00",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "UNKNOWN",
+      "accountAmount": { "amount": { "value": 1000, "currencyId": "RUR" } },
+      "accounts": [ { "shortCba": "70000032******8111", "role": "CREDIT" } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "d0000000-0000-0000-0000-000000000019" },
+      "status": "COMPLETE",
+      "title": "Вывели с брокерского счета",
+      "date": "2052-09-06T21:32 +03:00",
+      "time": "21:32:54",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "RETRBE_MONEY_OUT_ONLINE",
+      "accountAmount": { "amount": { "value": 6333.27, "currencyId": "RUR" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "accounts": [ { "shortCba": "*0001111", "role": "CREDIT", "accountId": 1001 } ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "e0000000-0000-0000-0000-000000000020" },
+      "status": "COMPLETE",
+      "title": "Перевели по номеру карты",
+      "date": "2052-09-28T21:11 +03:00",
+      "time": "21:11:08",
+      "operationType": "CARD",
+      "operationSubtype": "EXTERNAL_C2C",
+      "accountAmount": { "amount": { "value": -30000, "currencyId": "RUR" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "merchant": { "description": "Перевели по номеру карты", "mcc": "6538" },
+      "accounts": [ { "shortCba": "40817810******1111", "role": "DEBIT", "accountId": 1001 } ],
+      "cards": [
+        { "shortNum": "520000******1111", "role": "DEBIT", "cardId": 5551 },
+        { "shortNum": "410015******8107", "role": "CREDIT" }
+      ]
+    },
+    {
+      "primaryId": { "type": "HISTORY_OPERATION_ID", "value": "f0000000-0000-0000-0000-000000000021" },
+      "status": "COMPLETE",
+      "title": "ООО Управляющая компания",
+      "date": "2052-12-10T16:48 +03:00",
+      "time": "16:48:25",
+      "operationType": "ACCOUNT",
+      "operationSubtype": "TRANSFER_TO_LEGAL",
+      "accountAmount": { "amount": { "value": -12439.35, "currencyId": "RUR" } },
+      "category": { "id": "14", "name": "Платежи и переводы" },
+      "accounts": [
+        { "shortCba": "*0001111", "role": "DEBIT", "accountName": "Текущий счет", "accountId": 1001 },
+        { "shortCba": "*0000008", "role": "CREDIT", "clientName": "ООО Управляющая компания" }
+      ],
+      "operationDetails": [ { "key": "PAYMENT_PURPOSE", "value": "Квартплата 11.2052", "title": "Назначение платежа" } ],
+      "techDetails": [ { "key": "UTILITY_PAYMENT_INDICATOR", "value": "true" } ]
+    }
+  ]
+}

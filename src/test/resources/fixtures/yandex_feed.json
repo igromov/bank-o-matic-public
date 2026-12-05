@@ -1,0 +1,345 @@
+{
+  "format": "bank-o-matic/yandex-feed",
+  "version": 1,
+  "exportedAt": "2054-09-30T12:00:00.000Z",
+  "owner": "Демо Д.",
+  "period": {
+    "from": "2054-08-31T21:00:00.000Z",
+    "to": "2054-09-30T21:00:00.000Z"
+  },
+  "sources": [
+    {
+      "filterId": "<SOURCE>::WALLET_pa_FIXTURE",
+      "title": "Карта Пэй",
+      "items": [
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "774.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-07T09:00:00.000Z",
+          "description": "Яндекс",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAwMQ==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2001\",\"chainId\":\"2001\",\"operationTimestamp\":\"2054-09-07T09:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Такси"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "1173.20",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-07T10:30:00.000Z",
+          "description": "Супермаркеты",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::LINKED_TRUST_PURCHASE_TOKEN::::::MjAwMg==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2002\",\"chainId\":\"2002\",\"operationTimestamp\":\"2054-09-07T10:30:00.000Z\",\"chainVersionIds\":[0,4,5]},{\"type\":\"OHIO_LINKED_TXNS\",\"operationId\":\"trust_abc\",\"operationTimestamp\":\"2054-09-07T10:29:58Z\",\"trustPaymentId\":\"abc\"}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Лавка"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "5400.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-08T06:00:00.000Z",
+          "description": "Авиалинии",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAwMw==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2003\",\"chainId\":\"2003\",\"operationTimestamp\":\"2054-09-08T06:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Победа"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "99.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-08T12:00:00.000Z",
+          "description": "Возврат",
+          "direction": "CREDIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAwNA==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2004\",\"chainId\":\"2004\",\"operationTimestamp\":\"2054-09-08T12:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Лавка"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "5000.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-11T09:00:03.000Z",
+          "description": "Перевод",
+          "direction": "CREDIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzMw==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2033\",\"chainId\":\"2033\",\"operationTimestamp\":\"2054-09-09T08:15:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Демо Д. "
+          },
+          "details": {
+            "id": "x",
+            "additionalFieldsList": [
+              {
+                "title": "Подробнее",
+                "additionalFields": [
+                  {
+                    "name": "Перевод с номера телефона",
+                    "value": "+7 900 000-00-00"
+                  },
+                  {
+                    "name": "Банк отправителя",
+                    "value": "Т‑Банк"
+                  },
+                  {
+                    "name": "Статус",
+                    "value": "Выполнено"
+                  },
+                  {
+                    "name": "Код операции",
+                    "value": "B0000000000000000000000000000001"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "1500.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-09T19:00:00.000Z",
+          "description": "Перевод",
+          "direction": "CREDIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzNA==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2034\",\"chainId\":\"2034\",\"operationTimestamp\":\"2054-09-09T19:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Пример Б."
+          },
+          "details": {
+            "id": "x",
+            "additionalFieldsList": [
+              {
+                "title": "Подробнее",
+                "additionalFields": [
+                  {
+                    "name": "Перевод с номера телефона",
+                    "value": "+7 900 111-11-11"
+                  },
+                  {
+                    "name": "Банк отправителя",
+                    "value": "Сбербанк"
+                  },
+                  {
+                    "name": "Статус",
+                    "value": "Выполнено"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "1000.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-10T07:00:00.000Z",
+          "description": "С карты Visa •••• 1234",
+          "direction": "CREDIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzNQ==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2035\",\"chainId\":\"2035\",\"operationTimestamp\":\"2054-09-10T07:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Пополнение"
+          },
+          "details": {
+            "id": "x",
+            "additionalFieldsList": [
+              {
+                "title": "Подробнее",
+                "additionalFields": [
+                  {
+                    "name": "Способ оплаты",
+                    "value": "С карты Visa •••• 1234"
+                  },
+                  {
+                    "name": "Статус",
+                    "value": "Выполнено"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "4798.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-10T08:00:00.000Z",
+          "description": "Супермаркеты",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzNg==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2036\",\"chainId\":\"2036\",\"operationTimestamp\":\"2054-09-10T08:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "FAIL",
+          "title": {
+            "compound": null,
+            "plain": "Маркет"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "720.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-10T08:01:00.000Z",
+          "description": "Яндекс",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzNw==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2037\",\"chainId\":\"2037\",\"operationTimestamp\":\"2054-09-10T08:01:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CANCEL",
+          "title": {
+            "compound": null,
+            "plain": "Лавка"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": null,
+            "plus": "100.0"
+          },
+          "comment": null,
+          "date": "2054-09-11T08:00:00.000Z",
+          "description": "Списано баллов",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzOA==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2038\",\"chainId\":\"2038\",\"operationTimestamp\":\"2054-09-11T08:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Лавка"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "906.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-11T09:00:00.000Z",
+          "description": "Яндекс",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjAzOQ==::::false::::V4::[{\"type\":\"DEPOT\",\"operationId\":\"2039\",\"chainId\":\"2039\",\"operationTimestamp\":\"2054-09-11T09:00:00.000Z\",\"chainVersionIds\":[0]}]::true",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Яндекс.Доставка"
+          }
+        },
+        {
+          "__typename": "TransactionFeedOperation",
+          "amount": {
+            "money": {
+              "amount": "350.00",
+              "currency": "RUB"
+            },
+            "plus": null
+          },
+          "comment": null,
+          "date": "2054-09-12T09:00:00.000Z",
+          "description": "Фастфуд",
+          "direction": "DEBIT",
+          "id": "FEED_VIEW::UNQ_YABANK::::::MjA0MA==::::false",
+          "rightSubTitle": null,
+          "sectionKey": "SEPTEMBER::2026",
+          "statusCode": "CLEAR",
+          "title": {
+            "compound": null,
+            "plain": "Кофейня у дома"
+          }
+        }
+      ]
+    }
+  ]
+}

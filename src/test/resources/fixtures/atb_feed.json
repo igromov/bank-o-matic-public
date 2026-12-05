@@ -1,0 +1,362 @@
+{
+  "format": "bank-o-matic/atb-feed",
+  "version": 1,
+  "exportedAt": "2054-10-01T09:00:00.000Z",
+  "period": {
+    "from": "2038-01-01",
+    "to": "2054-10-01"
+  },
+  "client": {
+    "firstName": "Демо",
+    "lastName": "Тестов"
+  },
+  "accounts": [
+    {
+      "accountId": "900000000002",
+      "productName": "Текущий банковский счет",
+      "currency": "RUB",
+      "openDate": "2054-08-25",
+      "closeDate": null,
+      "number": "40817810000000002222",
+      "amount": "1500.5",
+      "cardFlag": false,
+      "isSavingsAccount": false
+    },
+    {
+      "accountId": "900000000003",
+      "productName": "CARD АТБ карта (CNY)",
+      "currency": "CNY",
+      "openDate": "2054-08-26",
+      "closeDate": null,
+      "number": "40817156000000003333",
+      "amount": "634.53",
+      "cardFlag": true,
+      "isSavingsAccount": false
+    },
+    {
+      "accountId": "900000000004",
+      "productName": "Накопительный счет",
+      "currency": "RUB",
+      "openDate": "2054-08-25",
+      "closeDate": "2054-09-30",
+      "number": "40817810000000004444",
+      "amount": "0",
+      "cardFlag": false,
+      "isSavingsAccount": true
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "900000000001",
+      "maskCardNumber": "410012****1111",
+      "balance": "634.53",
+      "currency": "CNY",
+      "accountNumber": "40817156000000003333",
+      "isCreditCard": false,
+      "creditLimit": null,
+      "totalDebt": null
+    }
+  ],
+  "deposits": {
+    "data": []
+  },
+  "credits": [],
+  "operations": {
+    "operationsPerDates": [
+      {
+        "operationsDate": "2054-09-15",
+        "operations": [
+          {
+            "maskCardNumber": "4100 12** **** 1111",
+            "id": "5001",
+            "productId": "900000000001",
+            "productType": "CARD",
+            "crossRef": [],
+            "sbp": false,
+            "changeType": "DECREASE",
+            "messageClass": "FINANCIAL",
+            "operationDate": "2054-09-16T00:00:00+03:00",
+            "transactionDate": "2054-09-15T07:19:33+03:00",
+            "status": "PROCESSED",
+            "name": "SHAirportDutyFree",
+            "title": "SHAirportDutyFree",
+            "type": "Покупки",
+            "operationType": "PayService",
+            "merchant": {
+              "mcc": "5399"
+            },
+            "reference": {
+              "authCode": "100001"
+            },
+            "operationAmount": {
+              "amount": 160,
+              "currency": "CNY"
+            },
+            "transactionAmount": {
+              "amount": 160,
+              "currency": "CNY"
+            },
+            "feeAmount": {},
+            "nationalAmount": {
+              "amount": 2059.2,
+              "currency": "RUB"
+            },
+            "parentCategory": "products",
+            "parentCategoryName": "Продукты",
+            "category": "hypermarkets",
+            "categoryName": "Гипермаркеты"
+          },
+          {
+            "maskCardNumber": "4100 12** **** 1111",
+            "id": "5002",
+            "productId": "900000000001",
+            "productType": "CARD",
+            "crossRef": [],
+            "sbp": false,
+            "changeType": "DECREASE",
+            "messageClass": "FINANCIAL",
+            "operationDate": "2054-09-16T00:00:00+03:00",
+            "transactionDate": "2054-09-15T04:10:35+03:00",
+            "status": "IN_PROGRESS",
+            "name": "DIDI Taxi",
+            "title": "DIDI Taxi",
+            "type": "Покупки",
+            "operationType": "PayService",
+            "merchant": {
+              "mcc": "5399"
+            },
+            "operationAmount": {
+              "amount": 82,
+              "currency": "CNY"
+            },
+            "transactionAmount": {
+              "amount": 82,
+              "currency": "CNY"
+            },
+            "feeAmount": {},
+            "nationalAmount": {
+              "amount": 1055.34,
+              "currency": "RUB"
+            },
+            "category": "hypermarkets",
+            "categoryName": "Гипермаркеты"
+          },
+          {
+            "maskCardNumber": "4100 12** **** 1111",
+            "id": "5003",
+            "productId": "900000000001",
+            "productType": "CARD",
+            "crossRef": [],
+            "sbp": false,
+            "changeType": "INCREASE",
+            "messageClass": "FINANCIAL",
+            "operationDate": "2054-09-16T00:00:00+03:00",
+            "transactionDate": "2054-09-15T02:00:00+03:00",
+            "status": "PROCESSED",
+            "name": "UNIQLO",
+            "title": "UNIQLO",
+            "type": "Покупки",
+            "operationType": "PayService",
+            "merchant": {
+              "mcc": "5399"
+            },
+            "operationAmount": {
+              "amount": 99,
+              "currency": "CNY"
+            },
+            "transactionAmount": {
+              "amount": 99,
+              "currency": "CNY"
+            },
+            "feeAmount": {},
+            "nationalAmount": {
+              "amount": 1274.13,
+              "currency": "RUB"
+            },
+            "category": "hypermarkets",
+            "categoryName": "Гипермаркеты"
+          },
+          {
+            "category": "money_transfers_own",
+            "categoryName": "Между своими счетами",
+            "changeType": "INCREASE",
+            "corrBank": "Ф-л Азиатско-Тихоокеанский Банк АО в г.Москва",
+            "corrName": "ДЕМО ТЕСТОВИЧ С.",
+            "crossRef": [],
+            "documentId": "7001",
+            "feeAmount": {},
+            "id": "6001",
+            "maskCardNumber": "4100 12** **** 1111",
+            "name": "Конвертация",
+            "nationalAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "operationAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "operationDate": "2054-09-15T01:18:20.269+03:00",
+            "operationType": "SelfBankTransferMF",
+            "parentCategory": "internet_bank",
+            "parentCategoryName": "Интернет-банк",
+            "productId": "900000000001",
+            "productType": "CARD",
+            "purpose": "Перевод средств между своими счетами. НДС не облагается.",
+            "sbp": false,
+            "status": "PROCESSED",
+            "transactionAmount": {
+              "amount": 1152.07,
+              "currency": "CNY"
+            },
+            "transactionDate": "2054-09-15T01:18:20+03:00",
+            "type": "Платежное поручение"
+          },
+          {
+            "category": "money_transfers_own",
+            "categoryName": "Между своими счетами",
+            "changeType": "DECREASE",
+            "corrBank": "Ф-л Азиатско-Тихоокеанский Банк АО в г.Москва",
+            "corrName": "ДЕМО ТЕСТОВИЧ С.",
+            "crossRef": [],
+            "documentId": "7001",
+            "feeAmount": {},
+            "id": "6001",
+            "name": "Конвертация",
+            "nationalAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "operationAmount": {
+              "amount": 1152.07,
+              "currency": "CNY"
+            },
+            "operationDate": "2054-09-15T01:18:20.269+03:00",
+            "operationType": "SelfBankTransferMF",
+            "parentCategory": "internet_bank",
+            "parentCategoryName": "Интернет-банк",
+            "productId": "900000000002",
+            "productType": "ACCOUNT",
+            "purpose": "Перевод средств между своими счетами. НДС не облагается.",
+            "sbp": false,
+            "status": "PROCESSED",
+            "transactionAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "transactionDate": "2054-09-15T01:18:20+03:00",
+            "type": "Платежное поручение"
+          }
+        ]
+      },
+      {
+        "operationsDate": "2054-09-14",
+        "operations": [
+          {
+            "category": "money_transfers",
+            "categoryName": "Переводы",
+            "changeType": "INCREASE",
+            "corrBank": "Т-Банк",
+            "corrName": "ДЕМО ТЕСТОВИЧ С",
+            "corrPhone": "+70000000000",
+            "correspondent": "ДЕМО ТЕСТОВИЧ С",
+            "crossRef": [],
+            "documentId": "7002",
+            "feeAmount": {},
+            "id": "A0000000000000000000000000000001",
+            "name": "Перевод по номеру телефона",
+            "nationalAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "operationAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "operationDate": "2054-09-14T15:52:20.542+03:00",
+            "operationType": "TransferMe2Me",
+            "parentCategory": "internet_bank",
+            "parentCategoryName": "Интернет-банк",
+            "productId": "900000000002",
+            "productType": "ACCOUNT",
+            "sbp": true,
+            "sbpTransferType": "SRT_C2C_CREDIT",
+            "status": "PROCESSED",
+            "transactionAmount": {
+              "amount": 15000,
+              "currency": "RUB"
+            },
+            "transactionDate": "2054-09-14T15:52:20+03:00",
+            "type": "Платежное поручение"
+          }
+        ]
+      },
+      {
+        "operationsDate": "2054-08-25",
+        "operations": [
+          {
+            "category": "money_transfers",
+            "categoryName": "Переводы",
+            "changeType": "DECREASE",
+            "corrBank": "Ф-л Азиатско-Тихоокеанский Банк АО в г.Москва",
+            "corrName": "Ф-л Азиатско-Тихоокеанский Банк АО в г.Москва",
+            "crossRef": [],
+            "documentId": "7003",
+            "feeAmount": {},
+            "id": "6002",
+            "maskCardNumber": "4100 12** **** 1111",
+            "name": "Комиссия",
+            "nationalAmount": {
+              "amount": 7059.62,
+              "currency": "RUB"
+            },
+            "operationAmount": {
+              "amount": 570,
+              "currency": "CNY"
+            },
+            "operationDate": "2054-08-25T15:16:59.426+03:00",
+            "operationType": "SelfBankTransferMF",
+            "parentCategory": "internet_bank",
+            "parentCategoryName": "Интернет-банк",
+            "productId": "900000000001",
+            "productType": "CARD",
+            "purpose": "Гашение суммы комиссий по договору 0000001 от 25.08.2054",
+            "sbp": false,
+            "status": "PROCESSED",
+            "transactionAmount": {
+              "amount": 570,
+              "currency": "CNY"
+            },
+            "transactionDate": "2054-08-25T15:16:59+03:00",
+            "type": "Банковский ордер"
+          }
+        ]
+      }
+    ],
+    "accounts": [
+      {
+        "accountId": "900000000002",
+        "cardFlag": false,
+        "currency": "RUB",
+        "number": "408178******2222",
+        "status": "WORK"
+      },
+      {
+        "accountId": "900000000003",
+        "cardFlag": true,
+        "currency": "CNY",
+        "number": "408171******3333",
+        "status": "WORK"
+      }
+    ],
+    "cards": [
+      {
+        "id": "900000000001",
+        "accountId": "900000000003",
+        "currency": "CNY",
+        "maskCardNumber": "4100 12** **** 1111",
+        "status": "WORK"
+      }
+    ]
+  }
+}

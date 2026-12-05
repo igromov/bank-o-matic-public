@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: bank-o-matic
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/bankomatic}
+    username: ${DB_USER:bankomatic}
+    password: ${DB_PASSWORD:bankomatic}
+    hikari:
+      # v2 живёт в своей схеме: данные v1 остаются нетронутыми в public
+      schema: ${DB_SCHEMA:v2}
+  flyway:
+    schemas: ${DB_SCHEMA:v2}
+    default-schema: ${DB_SCHEMA:v2}
+  jooq:
+    sql-dialect: POSTGRES
+
+server:
+  error:
+    # Причины отказа (неизвестный банк, неверная категория) показываются пользователю как есть.
+    include-message: always
+
+logging:
+  level:
+    app.bankomatic: DEBUG
+
+app:
+  # Подтверждённый телефон владельца для переводов Райффайзена; пусто — эвристика по истории.
+  raiffeisen-own-phone: ${APP_RAIFFEISEN_OWN_PHONE:}
+  # Часовой пояс, в котором показываются и раскладываются по дням операции.
+  # Банки отдают время в UTC — переводим в этот пояс при импорте.
+  timezone: ${APP_TIMEZONE:Europe/Moscow}
+  # Кто ещё, кроме своего фронта, может ходить в /api из браузера: dev-сервер Vite и
+  # расширение-выгрузчик (id закреплён ключом в extension/manifest.json).
+  cors-origins: ${APP_CORS_ORIGINS:http://localhost:5173,chrome-extension://lepalelecccnfknkcfplppjbckklpifi}

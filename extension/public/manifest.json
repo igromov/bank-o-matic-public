@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "bank-o-matic",
+  "version": "0.1.0",
+  "description": "Выгрузка операций из кабинетов банков в bank-o-matic (локально).",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm6oQytel2q1yD6kKbfeCuW+FGZ0SEw/BUNpSGtLFTELQX/3xVCtv3m4T3L6lisdMk4JN38ipNKWBPThiCkxUWdbTaA4xXMFBPr5WUau4BalLy745NIW3X3hlsWzNYlS46XiP7C6s7WTORUK4XnS7V19Xx4kPsbWV+uoLmE4SAhLW+3mRGJ0Bebrb+Xb1QtjNP2RTFoUOMlmYtuH60PhELb6aJ1ScHbKVJwnFQwsxtuy9Zpc/GtC6ra0jUl9aKqa9J2Ix1U4b7jPeW2FrMYdbh1niJJKh97lZTvMTmnjPWa4GchzHg9ujbYKNtBKyvi44KEWzSmLFBY2/F7jGLfkmzQIDAQAB",
+  "permissions": ["alarms", "scripting", "storage", "unlimitedStorage", "sidePanel", "tabs"],
+  "host_permissions": [
+    "https://pwa.bspb.ru/*",
+    "https://my.atb.su/*",
+    "https://mobile.atb.su/*",
+    "https://www.tbank.ru/*",
+    "https://bank.yandex.ru/*",
+    "https://finance.ozon.ru/*",
+    "https://online.raiffeisen.ru/*",
+    "http://localhost:8080/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "bank-o-matic" },
+  "side_panel": { "default_path": "panel.html" }
+}

@@ -1,0 +1,142 @@
+{
+  "format": "bank-o-matic/bspb-feed",
+  "version": 1,
+  "exportedAt": "2054-10-01T09:00:00.000Z",
+  "period": { "from": "2050-10-31", "to": "2054-10-01" },
+  "customer": { "names": ["Тестов", "Демо", "Тестович"], "mobilePhone": "79000000000" },
+  "accounts": {
+    "accounts": [
+      { "id": 100000000001, "number": "40817810000000000001", "type": "CURRENT", "currency": "RUB", "balance": 1500, "available": 1500, "status": "ACTIVE" }
+    ],
+    "hiddenAccounts": []
+  },
+  "deposits": {
+    "deposits": [
+      {
+        "id": 300000000002, "type": "SAVINGS_ACCOUNT", "name": { "ru": "Накопительный счет" }, "currency": "RUB",
+        "rate": 11.5, "startDate": "2053-08-11", "accountBalance": 20041.1,
+        "agreementNumber": "00/0000/0000-00000001", "periodInterestAmount": 41.1, "interestType": "MIN_BALANCE",
+        "interestPayout": { "period": "Ежемесячно в конце месяца", "toDepositAccount": true, "toServiceAccount": false },
+        "account": { "id": 100000000002, "number": "40817810000000000002", "type": "SAVINGS" }
+      },
+      {
+        "id": 300000000003, "type": "DEPOSIT", "name": { "ru": "Белые ночи" }, "currency": "RUB",
+        "rate": 13, "startDate": "2054-08-02", "until": "2055-01-30", "accountBalance": 100000,
+        "agreementNumber": "00/0000/0000-00000003", "serviceAccountId": 100000000001,
+        "interestPayout": { "period": "По окончании срока", "toDepositAccount": true, "toServiceAccount": false },
+        "account": { "id": 100000000003, "number": "42305810000000000003", "type": "DEPOSIT" }
+      }
+    ],
+    "hiddenDeposits": []
+  },
+  "loans": { "loans": [] },
+  "transactions": [
+    {
+      "ref": "STATEMENT_SERVICE:1001", "type": "FAST_PAYMENT", "status": "DONE",
+      "amount": { "value": 50000, "currency": "RUB" }, "date": "2053-08-11T18:50:24+03:00",
+      "operationCode": "A0000000000000000000000000000001",
+      "description": "Входящий перевод по СБП, Демо Тестович Т, 0079000000000, Райффайзен Банк, , Код операции A0000000000000000000000000000001. НДС не облагается..",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountNumber": "30233810000000000000", "name": "ПАО \"БАНК \"САНКТ-ПЕТЕРБУРГ\"", "terminal": "Демо Тестович Т" },
+      "fast": { "payer": "Демо Тестович Т", "bankName": "Райффайзен Банк", "phone": "79000000000" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1002", "type": "FAST_PAYMENT", "status": "DONE",
+      "amount": { "value": 1500, "currency": "RUB" }, "date": "2053-08-12T10:00:00+03:00",
+      "operationCode": "A0000000000000000000000000000002",
+      "description": "Входящий перевод по СБП, Пример Тестовна Б, 0079111111111, Т-Банк, , Код операции A0000000000000000000000000000002. НДС не облагается..",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountNumber": "30233810000000000000", "name": "ПАО \"БАНК \"САНКТ-ПЕТЕРБУРГ\"", "terminal": "Пример Тестовна Б" },
+      "fast": { "payer": "Пример Тестовна Б", "bankName": "Т-Банк", "phone": "79111111111" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1003", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": -20000, "currency": "RUB" }, "date": "2053-08-11T00:00:00+03:00",
+      "operationCode": "2000000000001",
+      "description": "Перечисление денежных средств на основании заявления клиента от 11/08/2053. НДС не облагается. .",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountId": 100000000002, "accountNumber": "40817810000000000002", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1004", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": 20000, "currency": "RUB" }, "date": "2053-08-11T18:51:35+03:00",
+      "operationCode": "2000000000001",
+      "description": "Перечисление денежных средств на основании заявления клиента от 11/08/2053. НДС не облагается. .",
+      "owner": { "accountId": 100000000002, "accountNumber": "40817810000000000002", "accountType": "SAVINGS" },
+      "party": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1005", "type": "COMMON", "status": "DONE",
+      "amount": { "value": 41.1, "currency": "RUB" }, "date": "2053-08-31T07:07:17+03:00",
+      "operationCode": "2000000000002",
+      "description": "Перечисление процентов по договору № 00/0000/0000-00000001 от 11.08.2053..",
+      "owner": { "accountId": 100000000002, "accountNumber": "40817810000000000002", "accountType": "SAVINGS" },
+      "party": { "accountNumber": "47411810000000000000", "name": "ПАО \"БАНК \"САНКТ-ПЕТЕРБУРГ\"" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1006", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": -5000, "currency": "RUB" }, "date": "2054-02-09T21:37:35+03:00",
+      "operationCode": "2000000000003",
+      "description": "Перевод денежных средств НДС не облагается. . Интернет-банк",
+      "owner": { "accountId": 100000000004, "accountNumber": "42305810000000000004", "accountType": "DEPOSIT", "depositName": "Летний" },
+      "party": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "PAYMENT_SERVICE:2001", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": -5000, "currency": "RUB" }, "date": "2054-02-09T21:37:34+03:00",
+      "operationCode": "260209000000000001",
+      "description": "Перевод денежных средств",
+      "owner": { "accountId": 100000000004, "accountNumber": "42305810000000000004", "accountType": "DEPOSIT", "depositName": "Летний" },
+      "party": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1007", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": 5000, "currency": "RUB" }, "date": "2054-02-09T21:37:40+03:00",
+      "operationCode": "2000000000003",
+      "description": "Перевод денежных средств НДС не облагается. . Интернет-банк",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountId": 100000000004, "accountNumber": "42305810000000000004", "name": "Тестов Демо Тестович" },
+      "merchant": { "category": "Перевод" }
+    },
+    {
+      "ref": "PAYMENT_SERVICE:2002", "type": "DEPOSITINITIAL_PAYMENT", "status": "DONE",
+      "amount": { "value": -100000, "currency": "RUB" }, "date": "2054-08-02T22:51:00+03:00",
+      "operationCode": "2000000000004",
+      "description": "Открытие вклада по договору № 00/0000/0000-00000003.",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountId": 100000000003, "accountNumber": "42305810000000000003", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1008", "type": "PERSONAL_PAYMENT", "status": "DONE",
+      "amount": { "value": 100000, "currency": "RUB" }, "date": "2054-08-02T22:51:08+03:00",
+      "operationCode": "2000000000004",
+      "description": "Открытие вклада по договору № 00/0000/0000-00000003. Интернет-банк",
+      "owner": { "accountId": 100000000003, "accountNumber": "42305810000000000003", "accountType": "DEPOSIT", "depositName": "Белые ночи" },
+      "party": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "name": "Тестов Демо Тестович" }
+    },
+    {
+      "ref": "PAYMENT_SERVICE:2003", "type": "PERSONAL_PAYMENT", "status": "REJECTED",
+      "amount": { "value": -300, "currency": "RUB" }, "date": "2054-08-03T12:00:00+03:00",
+      "operationCode": "2000000000005",
+      "description": "Перевод отменён",
+      "owner": { "accountId": 100000000001, "accountNumber": "40817810000000000001", "accountType": "CURRENT" },
+      "party": { "accountNumber": "40817810999999999999", "name": "Кто-то" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1009", "type": "COMMON", "status": "DONE",
+      "amount": { "value": 250.5, "currency": "RUB" }, "date": "2053-09-01T08:10:00+03:00",
+      "operationCode": "2000000000009",
+      "description": "Перечисление процентов по договору № 00/0000/0000-00000004 от 01.06.2053 за период с 01.06.2053 по 31.08.2053. НДС не облагается..",
+      "owner": { "accountId": 100000000002, "accountNumber": "40817810000000000002", "accountType": "SAVINGS", "depositName": "Накопительный счет" },
+      "party": { "accountNumber": "47411810000000000000", "name": "ПАО \"БАНК \"САНКТ-ПЕТЕРБУРГ\"" }
+    },
+    {
+      "ref": "STATEMENT_SERVICE:1010", "type": "COMMON", "status": "DONE",
+      "amount": { "value": 120.25, "currency": "RUB" }, "date": "2053-12-01T08:10:00+03:00",
+      "operationCode": "2000000000010",
+      "description": "Перечисление процентов по договору № 00/0000/0000-00000004 от 01.06.2053 за период с 01.09.2053 по 30.11.2053.",
+      "owner": { "accountId": 100000000004, "accountNumber": "42305810000000000004", "accountType": "DEPOSIT", "depositName": "Летний" },
+      "party": { "accountNumber": "47411810000000000000", "name": "ПАО \"БАНК \"САНКТ-ПЕТЕРБУРГ\"" }
+    }
+  ]
+}

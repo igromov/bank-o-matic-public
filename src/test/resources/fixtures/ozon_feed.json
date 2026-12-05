@@ -1,0 +1,289 @@
+{
+  "format": "bank-o-matic/ozon-feed",
+  "version": 1,
+  "exportedAt": "2054-10-08T12:00:00.000Z",
+  "owner": "Демо",
+  "period": {
+    "from": "2051-01-01",
+    "to": "2054-10-08"
+  },
+  "accounts": [
+    {
+      "accountNumber": "40914810800000001111",
+      "openDate": "2052-01-15",
+      "productTypeV3": "EDS_UPRID_810",
+      "status": "OPENED", "balance": 350850
+    }
+  ],
+  "operations": [
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 82000,
+          "currencyName": "RUR"
+        },
+        "sign": "NEGATIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000001",
+      "groupOperationType": "OZON",
+      "meta": {
+        "__typename": "OzonClearingOperationMeta",
+        "paymentKind": "OZON"
+      },
+      "ozonOrderNumber": "70000031-0001",
+      "purpose": "Ozon",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Покупка",
+      "time": "2054-09-19T09:50:48Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 19500,
+          "currencyName": "RUR"
+        },
+        "sign": "POSITIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000002",
+      "groupOperationType": "OZON",
+      "meta": {
+        "__typename": "OzonRefundOperationMeta",
+        "paymentKind": "OZON"
+      },
+      "ozonOrderNumber": "70000031-0001",
+      "purpose": "Возврат средств",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Возвраты",
+      "time": "2054-09-25T15:56:47Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 71700,
+          "currencyName": "RUR"
+        },
+        "sign": "NEGATIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000003",
+      "groupOperationType": "OZON",
+      "ozonOrderNumber": "70000031-0002",
+      "purpose": "Ozon",
+      "status": "GROUP_OPERATION_CANCELED",
+      "subtitle": "Покупка",
+      "time": "2054-09-19T09:50:48Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 14300,
+          "currencyName": "RUR"
+        },
+        "sign": "NEGATIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000004",
+      "groupOperationType": "OZON",
+      "ozonOrderNumber": "70000031-0003",
+      "purpose": "Ozon",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Покупка",
+      "time": "2054-09-20T10:00:00Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 500000,
+          "currencyName": "RUR"
+        },
+        "sign": "POSITIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Пополнения",
+      "counterpartyName": "Т-Банк",
+      "groupID": "A0000000000000000000000000000001",
+      "groupOperationType": "SBP_INCOMING",
+      "meta": {
+        "__typename": "SbpIncomingOperationMeta"
+      },
+      "purpose": "Демо Тестович С.",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Пополнения",
+      "time": "2054-09-27T11:20:02Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 100000,
+          "currencyName": "RUR"
+        },
+        "sign": "POSITIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Пополнения",
+      "counterpartyName": "Сбербанк",
+      "groupID": "A0000000000000000000000000000002",
+      "groupOperationType": "SBP_INCOMING",
+      "meta": {
+        "__typename": "SbpIncomingOperationMeta"
+      },
+      "purpose": "Пример Тестовна Б.",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Пополнения",
+      "time": "2054-09-28T11:20:02Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 300000,
+          "currencyName": "RUR"
+        },
+        "sign": "POSITIVE"
+      },
+      "accountProductTypeV3": "EDS_ANON_810",
+      "categoryGroupName": "Пополнения",
+      "counterpartyName": "Райффайзен Банк",
+      "groupID": "B0000000000000000000000000000003",
+      "groupOperationType": "SBP_INCOMING",
+      "meta": {
+        "__typename": "SbpIncomingOperationMeta"
+      },
+      "purpose": "Пополнение по номеру",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Пополнения",
+      "time": "2051-04-26T20:54:36Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 80100,
+          "currencyName": "RUR"
+        },
+        "sign": "NEGATIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000005",
+      "groupOperationType": "OZON",
+      "ozonOrderNumber": "70000031-0004",
+      "purpose": "Ozon",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Покупка",
+      "time": "2054-07-14T10:00:00Z"
+    },
+    {
+      "accountAmount": {
+        "amountAbs": {
+          "cents": 53400,
+          "currencyName": "RUR"
+        },
+        "sign": "POSITIVE"
+      },
+      "accountProductTypeV3": "EDS_UPRID_810",
+      "categoryGroupName": "Ozon",
+      "counterpartyName": "OZON",
+      "groupID": "aaaaaaaa-0000-0000-0000-000000000006",
+      "groupOperationType": "OZON",
+      "ozonOrderNumber": "70000031-0004",
+      "purpose": "Возврат средств",
+      "status": "GROUP_OPERATION_CONFIRMED",
+      "subtitle": "Возвраты",
+      "time": "2054-07-16T10:00:00Z"
+    }
+  ],
+  "orders": {
+    "70000031-0001": {
+      "number": "70000031-0001",
+      "title": "Тестовый заказ А",
+      "paidWith": "Ozon Банк",
+      "total": 820,
+      "goods": 820,
+      "delivery": "Без доплат",
+      "shipments": [
+        {
+          "status": "Получен",
+          "items": [
+            {
+              "name": "Товар А",
+              "seller": "Продавец А",
+              "sku": "111",
+              "price": 625,
+              "quantity": 2,
+              "attributes": [
+                "Тестовый цвет"
+              ],
+              "link": "/product/igrushka-111/"
+            },
+            {
+              "name": "Товар Б",
+              "seller": "Продавец Б",
+              "sku": "222",
+              "price": 195,
+              "quantity": 1,
+              "attributes": [],
+              "link": "/product/kapuchinator-222/"
+            }
+          ]
+        }
+      ]
+    },
+    "70000031-0004": {
+      "number": "70000031-0004",
+      "title": "Тестовый заказ Б",
+      "paidWith": "Ozon Банк",
+      "total": 267,
+      "goods": 267,
+      "delivery": "Входит в заказ",
+      "shipments": [
+        {
+          "status": "Получен",
+          "items": [
+            {
+              "name": "Товар В",
+              "seller": "Продавец В",
+              "sku": "333",
+              "price": 267,
+              "quantity": 1,
+              "attributes": [],
+              "link": "/product/x-333/"
+            }
+          ]
+        },
+        {
+          "status": "Отменён",
+          "items": [
+            {
+              "name": "Товар Г",
+              "seller": "Продавец В",
+              "sku": "444",
+              "price": 267,
+              "quantity": 1,
+              "attributes": [],
+              "link": "/product/x-444/"
+            },
+            {
+              "name": "Товар Д",
+              "seller": "Продавец В",
+              "sku": "555",
+              "price": 267,
+              "quantity": 1,
+              "attributes": [],
+              "link": "/product/x-555/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

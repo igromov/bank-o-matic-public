@@ -1,0 +1,55 @@
+services:
+  extension:
+    profiles: ["tools"]
+    image: node:22-alpine
+    working_dir: /build
+    volumes:
+      - ./extension:/source:ro
+      - ./extension/dist:/output
+    command:
+      - sh
+      - -ec
+      - |
+        cp /source/package*.json /source/tsconfig.json /source/vite.config.ts /source/panel.html .
+        cp -R /source/src /source/public .
+        npm ci
+        npm run build
+        cp -R dist/. /output/
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: bankomatic
+      POSTGRES_USER: bankomatic
+      POSTGRES_PASSWORD: bankomatic
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bankomatic"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Собранное приложение: фронт + бэкенд на http://localhost:8080. Запуск — ./start.ps1.
+  # Для разработки из IntelliJ поднимать только postgres (иначе оба хотят порт 8080).
+  app:
+    build: .
+    image: bank-o-matic:latest
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/bankomatic
+      DB_USER: bankomatic
+      DB_PASSWORD: bankomatic
+      APP_TIMEZONE: Europe/Moscow
+      APP_RAIFFEISEN_OWN_PHONE: ${APP_RAIFFEISEN_OWN_PHONE:-}
+    ports:
+      - "127.0.0.1:8080:8080"
+
+volumes:
+  postgres_data:

@@ -1,0 +1,1006 @@
+{
+  "format": "bank-o-matic/tbank-feed",
+  "version": 1,
+  "exportedAt": "2054-10-01T09:00:00.000Z",
+  "period": {
+    "from": "2054-09-01",
+    "to": "2054-10-01"
+  },
+  "chunks": [
+    {
+      "from": "2054-09-01",
+      "to": "2054-10-01",
+      "count": 22
+    }
+  ],
+  "accountsFlat": [
+    {
+      "id": "5000000001",
+      "name": "Black",
+      "accountType": "Current",
+      "currency": {
+        "name": "RUB"
+      },
+      "moneyAmount": {
+        "value": 50000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountBalance": {
+        "value": 50000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "creditLimit": {
+        "value": 0,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "creationDate": {
+        "milliseconds": 2262373200000
+      },
+      "hidden": false,
+      "cardNumbers": [
+        {
+          "id": "900001",
+          "name": "Дебетовая карта",
+          "value": "410011******1234",
+          "primary": true,
+          "statusCode": "NORM",
+          "paymentSystem": "VISA",
+          "expiration": {
+            "milliseconds": 2808594000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "5000000002",
+      "name": "Платинум",
+      "accountType": "Credit",
+      "currency": {
+        "name": "RUB"
+      },
+      "moneyAmount": {
+        "value": 98849.75,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "creditLimit": {
+        "value": 100000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "debtAmount": {
+        "value": 1150.25,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "creationDate": {
+        "milliseconds": 2388776400000
+      },
+      "hidden": false,
+      "cardNumbers": [
+        {
+          "id": "900002",
+          "name": "Кредитная карта",
+          "value": "410019******2222",
+          "primary": true,
+          "statusCode": "NORM",
+          "paymentSystem": "MASTERCARD",
+          "expiration": {
+            "milliseconds": 2808594000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "5000000003",
+      "name": "Вклад",
+      "accountType": "MultiDeposit",
+      "creationDate": {
+        "milliseconds": 2654197200000
+      },
+      "openDate": {
+        "milliseconds": 2654197200000
+      },
+      "plannedCloseDate": {
+        "milliseconds": 2677784400000
+      },
+      "accounts": [
+        {
+          "currency": {
+            "name": "RUB"
+          },
+          "depositRate": 12,
+          "moneyAmount": {
+            "value": 300000,
+            "currency": {
+              "name": "RUB"
+            }
+          },
+          "interest": {
+            "value": 1200,
+            "currency": {
+              "name": "RUB"
+            }
+          },
+          "typeOfInterest": "TO_DEPOSIT",
+          "currentLinkedAccount": "5000000001"
+        },
+        {
+          "currency": {
+            "name": "USD"
+          },
+          "depositRate": 2,
+          "moneyAmount": {
+            "value": 50,
+            "currency": {
+              "name": "USD"
+            }
+          },
+          "interest": {
+            "value": 0,
+            "currency": {
+              "name": "USD"
+            }
+          },
+          "typeOfInterest": "TO_CARD",
+          "currentLinkedAccount": "5000000001"
+        }
+      ],
+      "lastRenewalDate": {
+        "milliseconds": 2669835600000
+      }
+    },
+    {
+      "id": "5000000004",
+      "name": "Накопительный",
+      "accountType": "Saving",
+      "currency": {
+        "name": "RUB"
+      },
+      "moneyAmount": {
+        "value": 20000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountBalance": {
+        "value": 20000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "rate": 9,
+      "creationDate": {
+        "milliseconds": 2528226000000
+      },
+      "hidden": false
+    },
+    {
+      "id": "5000000005",
+      "name": "Black USD",
+      "accountType": "Current",
+      "currency": {
+        "name": "USD"
+      },
+      "moneyAmount": {
+        "value": 13.99,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "accountBalance": {
+        "value": 13.99,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "creditLimit": {
+        "value": 0,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "creationDate": {
+        "milliseconds": 2357154000000
+      },
+      "hidden": true
+    },
+    {
+      "id": "70000031",
+      "name": "Райффайзен Банк *8101",
+      "accountType": "ExternalAccount",
+      "currency": {
+        "name": "RUB"
+      },
+      "moneyAmount": {
+        "value": 0,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "creationDate": {
+        "milliseconds": 2433013200000
+      },
+      "hidden": false,
+      "cardNumbers": [
+        {
+          "id": "70000031",
+          "name": "Райффайзен Банк *8101",
+          "value": "410017******8101",
+          "primary": true,
+          "status": "A",
+          "paymentSystem": "MASTERCARD",
+          "expiration": {
+            "milliseconds": 2561144400000
+          }
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "100001",
+      "authorizationId": "900001",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2672384400000
+      },
+      "amount": {
+        "value": 590.95,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 590.95,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "PEREKRESTOK",
+      "mcc": 5411,
+      "group": "PAY",
+      "brand": {
+        "name": "Перекрёсток"
+      },
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Супермаркеты"
+        },
+        "metacategory": {
+          "name": "Еда"
+        }
+      },
+      "cardNumber": "410011******1234"
+    },
+    {
+      "id": "100002",
+      "authorizationId": "900002",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2672470800000
+      },
+      "amount": {
+        "value": 200,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 200,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "PEREKRESTOK",
+      "mcc": 5411,
+      "group": "PAY",
+      "subgroup": {
+        "name": "Возврат"
+      },
+      "brand": {
+        "name": "Перекрёсток"
+      },
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Супермаркеты"
+        }
+      },
+      "cardNumber": "410011******1234"
+    },
+    {
+      "id": "100003",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2672557200000
+      },
+      "amount": {
+        "value": 3000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 3000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пример А.",
+      "mcc": 1,
+      "group": "TRANSFER",
+      "subcategory": "Пример А.",
+      "brand": {
+        "name": "Т-Банк"
+      },
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "cardNumber": "410013******3333"
+    },
+    {
+      "id": "100004",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2672643600000
+      },
+      "amount": {
+        "value": 700,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 700,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пример Б.",
+      "mcc": 0,
+      "group": "INCOME",
+      "subcategory": "Пример Б.",
+      "brand": {
+        "name": "Сбербанк"
+      },
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": "100005",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2672730000000
+      },
+      "amount": {
+        "value": 5000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 5000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Себе в другой банк",
+      "mcc": 1,
+      "group": "TRANSFER",
+      "subcategory": "Себе в другой банк",
+      "brand": {
+        "name": "Яндекс"
+      },
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "payment": {
+        "providerId": "p2p-anybank",
+        "fieldsValues": {
+          "maskedFIO": "Демо Д.",
+          "pointer": "+70000000000",
+          "workflowType": "SBPTransfer"
+        }
+      }
+    },
+    {
+      "id": "100006",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2672816400000
+      },
+      "amount": {
+        "value": 15000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 15000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Между своими счетами",
+      "mcc": 1,
+      "group": "TRANSFER",
+      "isInner": true,
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": "100007",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2672902800000
+      },
+      "amount": {
+        "value": 500000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 500000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пополнение вклада",
+      "mcc": 0,
+      "group": "TRANSFER",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": "100008",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2672989200000
+      },
+      "amount": {
+        "value": 723.8,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 723.8,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Кэшбэк",
+      "mcc": 0,
+      "group": "CORRECTION",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Бонусы"
+        }
+      }
+    },
+    {
+      "id": "100009",
+      "account": "5000000001",
+      "status": "FAILED",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2673075600000
+      },
+      "amount": {
+        "value": 999,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 999,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Отклонённая",
+      "group": "PAY",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Другое"
+        }
+      }
+    },
+    {
+      "id": "100010",
+      "account": "5000000002",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2673162000000
+      },
+      "amount": {
+        "value": 12.5,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "accountAmount": {
+        "value": 1150.25,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "STEAM",
+      "mcc": 5816,
+      "group": "PAY",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Ремонт и мебель"
+        }
+      },
+      "cardNumber": "410019******2222"
+    },
+    {
+      "id": "100011",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673248400000
+      },
+      "amount": {
+        "value": 81655.4,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 81655.4,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Проценты по вкладу",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Проценты"
+        }
+      }
+    },
+    {
+      "id": "100012",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673334800000
+      },
+      "amount": {
+        "value": 100000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 100000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Себе из другого банка",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "subcategory": "Себе из другого банка",
+      "senderDetails": "Демо Д.",
+      "brand": {
+        "name": "Райффайзенбанк"
+      },
+      "subgroup": {
+        "name": "Пополнение по номеру телефона"
+      }
+    },
+    {
+      "id": "100013",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673338400000
+      },
+      "amount": {
+        "value": 35000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 35000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Демо Д.",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "subcategory": "Демо Д.",
+      "senderDetails": "Демо Д.",
+      "brand": {
+        "name": "Райффайзенбанк"
+      },
+      "subgroup": {
+        "name": "Пополнение по номеру телефона"
+      }
+    },
+    {
+      "id": "100014",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2673342000000
+      },
+      "amount": {
+        "value": 4000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 4000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Демо Д.",
+      "mcc": 0,
+      "group": "TRANSFER",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "subcategory": "Демо Д.",
+      "brand": {
+        "name": "Озон Банк"
+      },
+      "payment": {
+        "providerId": "p2p-anybank",
+        "fieldsValues": {
+          "maskedFIO": "Демо Д.",
+          "pointer": "+70000000000",
+          "workflowType": "SBPTransfer"
+        }
+      }
+    },
+    {
+      "id": "100015",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673345600000
+      },
+      "amount": {
+        "value": 1500,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 1500,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Демо Д.",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "subcategory": "Демо Д.",
+      "senderDetails": "Демо Д.",
+      "brand": {
+        "name": "Сбербанк"
+      },
+      "subgroup": {
+        "name": "Пополнение по номеру телефона"
+      }
+    },
+    {
+      "id": "100016",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673349200000
+      },
+      "amount": {
+        "value": 193070.86,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 193070.86,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пополнение через Сбербанк",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "brand": {
+        "name": "Сбербанк"
+      },
+      "subgroup": {
+        "name": "Пополнения"
+      },
+      "partnerType": "BankDepositionType"
+    },
+    {
+      "id": "100017",
+      "account": "5000000003",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2672902800000
+      },
+      "amount": {
+        "value": 500000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 500000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Первичное пополнение вклада",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Пополнения"
+        }
+      },
+      "isInner": true,
+      "subgroup": {
+        "name": "Пополнения"
+      }
+    },
+    {
+      "id": "100018",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2673354800000
+      },
+      "amount": {
+        "value": 199,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 199,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Т-Мобайл +7 900 000-00-00",
+      "mcc": 0,
+      "group": "PAY",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Мобильная связь"
+        }
+      },
+      "isInner": true,
+      "brand": {
+        "name": "Т-Мобайл"
+      },
+      "payment": {
+        "providerId": "tinkoff-mobile"
+      }
+    },
+    {
+      "id": "100019",
+      "account": "5000000001",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673358400000
+      },
+      "amount": {
+        "value": 300,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 300,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пример В.",
+      "mcc": 0,
+      "group": "INCOME",
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      },
+      "subcategory": "Пример В.",
+      "brand": {
+        "name": "Т-Банк"
+      },
+      "subgroup": {
+        "name": "Пополнения"
+      }
+    },
+    {
+      "id": "100020",
+      "authorizationId": "900020",
+      "account": "5000000005",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2673500400000
+      },
+      "amount": {
+        "value": 100,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "accountAmount": {
+        "value": 100,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "rubAmount": {
+        "value": 8150.5,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Между своими счетами",
+      "group": "TRANSFER",
+      "isInner": true,
+      "mcc": 1,
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": "100021",
+      "authorizationId": "900021",
+      "account": "5000000003",
+      "status": "OK",
+      "type": "Credit",
+      "operationTime": {
+        "milliseconds": 2673586800000
+      },
+      "amount": {
+        "value": 50,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "accountAmount": {
+        "value": 50,
+        "currency": {
+          "name": "USD"
+        }
+      },
+      "rubAmount": {
+        "value": 4075.25,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Пополнение вклада",
+      "group": "INCOME",
+      "isInner": true,
+      "mcc": 1,
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": "100022",
+      "authorizationId": "900022",
+      "account": "5000000009",
+      "status": "OK",
+      "type": "Debit",
+      "operationTime": {
+        "milliseconds": 2656306800000
+      },
+      "amount": {
+        "value": 1000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "accountAmount": {
+        "value": 1000,
+        "currency": {
+          "name": "RUB"
+        }
+      },
+      "description": "Между своими счетами",
+      "group": "TRANSFER",
+      "isInner": true,
+      "mcc": 1,
+      "categoryInfo": {
+        "bankCategory": {
+          "name": "Переводы"
+        }
+      }
+    }
+  ]
+}
